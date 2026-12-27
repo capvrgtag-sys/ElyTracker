@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "elytratracker",
+  "version": "1.0.0",
+  "name": "Elytra Tracker",
+  "environment": "client",
+  "entrypoints": { "client": ["tracker.ElytraTracker"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
